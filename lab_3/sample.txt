@@ -2,3 +2,5 @@ sample text file
 this is a change made 
 hlwww
 change made for types of diff 
+
+text added and pushed to feature_2 branch 
