@@ -1,1 +1,4 @@
 sample text file 
+this is a change made 
+hlwww
+change made for types of diff 
